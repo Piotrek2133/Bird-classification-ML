@@ -1,0 +1,3 @@
+# Bird species classification with deep learning
+
+This project implements a bird species classification system using deep learning techniques. A pretrained ResNet18 convolutional neural network is fine-tuned to classify images of birds into 25 species. As a baseline, a traditional machine learning pipeline using PCA for dimensionality reduction followed by an SVM classifier is also implemented. The dataset contains 30,000 labeled bird images, and model performance is evaluated using accuracy, precision, recall, F1-score, confusion matrices, and saliency maps. The deep learning model significantly outperforms the classical approach, demonstrating the effectiveness of transfer learning for image classification tasks.
